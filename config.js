@@ -4,9 +4,14 @@
    HIER den Access Key von Web3Forms eintragen. Er gilt für alle
    drei Formulare (Anmeldung, Ergänzung, Aktion einreichen).
 
-   So kommt man an den Schlüssel:
+   ACHTUNG: Der unten eingetragene Schlüssel gehört noch zu
+   info@laendle-digital.com. Der Schlüssel bestimmt das Ziel, nicht
+   der Text auf den Seiten – bis er ersetzt ist, landen alle
+   Einreichungen weiterhin in info@, obwohl überall gds@ steht.
+
+   Neuen Schlüssel holen:
      1. web3forms.com aufrufen
-     2. info@laendle-digital.com eintragen
+     2. gds@laendle-digital.com eintragen
      3. Der Schlüssel kommt per E-Mail – hier einsetzen
 
    Solange der Wert leer ist, bleibt das Absenden in allen

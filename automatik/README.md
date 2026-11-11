@@ -9,7 +9,7 @@ speichern, kein Werkzeug starten.
 ```
 Betrieb füllt das Formular aus
         │
-        ├─► Web3Forms ──► E-Mail an info@laendle-digital.com
+        ├─► Web3Forms ──► E-Mail an gds@laendle-digital.com
         │                 (mit Ansprechpartner, Telefon, Beschreibung)
         │
         └─► Annahmestelle (Cloudflare Worker)

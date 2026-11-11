@@ -5,7 +5,7 @@
    Kategorietext und Beschreibung. Daraus entstehen Kachel,
    Beiträge und Video.
 
-   Versand über Web3Forms an info@laendle-digital.com, Schlüssel
+   Versand über Web3Forms an gds@laendle-digital.com, Schlüssel
    siehe config.js. Das Logo geht als echte Datei mit.
 
    Ist in config.js zusätzlich GDS_AUTOMATIK_URL gesetzt, geht das
@@ -200,7 +200,7 @@
       notice.hidden = false;
       notice.querySelector("span").innerHTML =
         "<strong>Das hat nicht geklappt.</strong> Bitte versuchen Sie es noch einmal oder schicken Sie uns Ihre Angaben an " +
-        '<a href="mailto:info@laendle-digital.com">info@laendle-digital.com</a>.';
+        '<a href="mailto:gds@laendle-digital.com">gds@laendle-digital.com</a>.';
       notice.scrollIntoView({ behavior: "smooth", block: "center" });
     });
   });

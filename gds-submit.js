@@ -2,7 +2,7 @@
    Gesichter der Stadt – Versand über Web3Forms
 
    Alle drei Formulare senden hierüber an die Adresse, die bei
-   Web3Forms zum Access Key hinterlegt ist (info@laendle-digital.com).
+   Web3Forms zum Access Key hinterlegt ist (gds@laendle-digital.com).
    Der Schlüssel steht in config.js.
 
    Gesendet wird als multipart/form-data, damit Unterschriften als

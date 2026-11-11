@@ -6,7 +6,7 @@
    noch die eine Unterschrift unter der verbindlichen Anmeldung.
 
    Versendet wird über Web3Forms an die Adresse, die dort zum
-   Access Key hinterlegt ist (info@laendle-digital.com). Der
+   Access Key hinterlegt ist (gds@laendle-digital.com). Der
    Schlüssel steht in config.js.
 
    Per mailto ginge das nicht: allein die Unterschrift ergibt rund
@@ -218,7 +218,7 @@
       notice.hidden = false;
       notice.querySelector("span").innerHTML =
         "<strong>Das hat nicht geklappt.</strong> Bitte versuchen Sie es noch einmal oder schreiben Sie uns an " +
-        '<a href="mailto:info@laendle-digital.com">info@laendle-digital.com</a>.';
+        '<a href="mailto:gds@laendle-digital.com">gds@laendle-digital.com</a>.';
       notice.scrollIntoView({ behavior: "smooth", block: "center" });
     });
   });

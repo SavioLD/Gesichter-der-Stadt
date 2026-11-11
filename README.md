@@ -238,7 +238,13 @@ nicht. Den Aufbau des Bodys dokumentiert der Kopf von `anmeldung.js`.
 ### Versand über Web3Forms
 
 Alle drei Formulare senden über **Web3Forms** an die Adresse, die dort
-zum Access Key hinterlegt ist: `info@laendle-digital.com`.
+zum Access Key hinterlegt ist. Zieladresse ist `gds@laendle-digital.com`.
+
+**Der Schlüssel entscheidet, wohin die Mail geht – nicht der Text auf
+den Seiten.** Der aktuell in `config.js` eingetragene Schlüssel gehört
+noch zu `info@laendle-digital.com`. Solange er dort steht, kommen die
+Einreichungen weiter in `info@` an, obwohl auf allen Seiten `gds@`
+steht. Ein neuer Schlüssel für `gds@` behebt das.
 
 **Freischalten:** In `config.js` den Access Key eintragen –
 
@@ -247,7 +253,7 @@ window.GDS_WEB3FORMS_KEY = "hier-der-schluessel";
 ```
 
 Den Schlüssel gibt es auf web3forms.com, indem man dort
-`info@laendle-digital.com` einträgt; er kommt per E-Mail. Der Schlüssel
+`gds@laendle-digital.com` einträgt; er kommt per E-Mail. Der Schlüssel
 ist öffentlich und darf im Quelltext stehen. **Solange der Wert leer
 ist, bleibt das Absenden in allen drei Formularen gesperrt** und ein
 Hinweis erklärt das den Besuchern.
@@ -306,7 +312,7 @@ und die Zustimmung.
 
 Die Pflichtfelder werden im Browser geprüft, danach geht die Einreichung
 wie bei den anderen Formularen über Web3Forms an
-`info@laendle-digital.com`. Die Logik steht in `gesichter.js`.
+`gds@laendle-digital.com`. Die Logik steht in `gesichter.js`.
 
 Gegen Bots ist ein unsichtbares Honigtopf-Feld eingebaut.
 

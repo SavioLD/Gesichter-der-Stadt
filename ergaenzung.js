@@ -4,7 +4,7 @@
    Bestätigung der ergänzenden Bedingungen durch Betriebe, die
    bereits über das frühere Formular abgeschlossen haben.
 
-   Versand über Web3Forms an info@laendle-digital.com; der Access
+   Versand über Web3Forms an gds@laendle-digital.com; der Access
    Key steht in config.js. Die Unterschrift geht als PNG-Datei mit.
    Ohne hinterlegten Schlüssel bleibt das Absenden gesperrt.
 ============================================================ */
@@ -121,7 +121,7 @@
       notice.hidden = false;
       notice.querySelector("span").innerHTML =
         "<strong>Das hat nicht geklappt.</strong> Bitte versuchen Sie es noch einmal oder schreiben Sie uns an " +
-        '<a href="mailto:info@laendle-digital.com">info@laendle-digital.com</a>.';
+        '<a href="mailto:gds@laendle-digital.com">gds@laendle-digital.com</a>.';
       notice.scrollIntoView({ behavior: "smooth", block: "center" });
     });
   });
