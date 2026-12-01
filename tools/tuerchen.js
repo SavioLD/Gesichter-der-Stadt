@@ -167,7 +167,7 @@ ${istLoesung
      ${adresse ? `<div class="adresse">${esc(adresse)}, Rottweil</div>` : ""}
      <div class="kennung">Werbung</div>`
   : `<div class="frage">${esc(frage)}</div>
-     <div class="hinweis">Schreib deine Antwort in die Kommentare.<br />
+     <div class="hinweis">Antwort in die Kommentare und uns folgen.<br />
        Jede richtige Antwort ist ein Los. Ziehung am 25. Dezember.</div>`}
 </div>
 <div class="bogen"></div>`;
