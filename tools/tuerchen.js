@@ -72,22 +72,22 @@ body{width:${BREITE}px;height:${HOEHE}px;overflow:hidden;position:relative;
      background:${s.grund};font-family:"Roboto Condensed",sans-serif;
      -webkit-font-smoothing:antialiased}
 
-.eyebrow{position:absolute;left:92px;right:92px;top:${OBEN_FREI + 46}px;
-  font-family:"Inter",sans-serif;font-weight:600;font-size:27px;letter-spacing:.24em;
-  text-transform:uppercase;color:${s.marke};display:flex;align-items:center;gap:18px}
-.eyebrow::before{content:"";width:15px;height:15px;border-radius:50%;
+.eyebrow{position:absolute;left:92px;right:92px;top:${OBEN_FREI + 40}px;
+  font-family:"Inter",sans-serif;font-weight:600;font-size:38px;letter-spacing:.2em;
+  text-transform:uppercase;color:${s.marke};display:flex;align-items:center;gap:22px}
+.eyebrow::before{content:"";width:21px;height:21px;border-radius:50%;
   background:currentColor;flex:none}
 
 /* Die Kante hält das Türchen auch bei hellen Fotos als Rahmen lesbar. */
-.tuer{position:absolute;left:92px;top:450px;width:896px;height:900px;
+.tuer{position:absolute;left:92px;top:492px;width:896px;height:858px;
   border-radius:26px;overflow:hidden;background:#2b2622;
   background-image:url('${bild}');background-size:cover;background-position:center;
   box-shadow:inset 0 0 0 3px rgba(43,38,34,.16)}
 
-.plakette{position:absolute;left:46px;top:404px;width:188px;height:188px;
+.plakette{position:absolute;left:34px;top:434px;width:248px;height:248px;
   border-radius:50%;background:${s.badge};color:${s.badgeSchrift};
   display:flex;align-items:center;justify-content:center;
-  font-weight:700;font-size:${String(zahl).length > 1 ? 92 : 104}px;line-height:1;
+  font-weight:700;font-size:${String(zahl).length > 1 ? 118 : 138}px;line-height:1;
   letter-spacing:-.02em}
 
 .satz{position:absolute;left:92px;right:92px;top:1410px}
@@ -104,7 +104,7 @@ body{width:${BREITE}px;height:${HOEHE}px;overflow:hidden;position:relative;
 .bogen{position:absolute;left:-6%;right:-6%;bottom:0;height:150px;
   background:${stil === "creme" ? "#d5782a" : "#fbf8f2"};
   border-radius:50% 50% 0 0 / 70px 70px 0 0}
-.kennung{position:absolute;right:92px;top:${OBEN_FREI + 44}px;
+.kennung{position:absolute;right:92px;top:${OBEN_FREI + 50}px;
   font-family:"Inter",sans-serif;font-weight:600;font-size:24px;letter-spacing:.14em;
   text-transform:uppercase;color:${s.leise}}
 </style>
@@ -172,7 +172,9 @@ if (istLoesung) {
   const html = vorlage({
     zahl,
     bild: `data:${typ(p)};base64,${b64(p)}`,
-    stil: zahl % 2 ? "creme" : "orange",
+    /* Die Auflösung nimmt die Gegenfarbe ihres Rätsels: gleiche Zahl,
+       anderer Grund, damit die beiden Karten sich unterscheiden. */
+    stil: (zahl % 2 === 1) !== istLoesung ? "creme" : "orange",
     frage: hole("frage") || "Wo ist das?",
     betrieb, adresse, istLoesung,
   });
