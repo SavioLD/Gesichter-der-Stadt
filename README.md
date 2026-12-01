@@ -198,6 +198,48 @@ Die Dateien unter `reels/` sind die bisher gebauten Vorschaubilder –
 die Website liefert sie nicht aus, sie werden beim Hochladen des Reels
 in Instagram als Titelbild ausgewählt.
 
+## Adventskalender
+
+24 Türchen als Instagram-Stories: jeden Tag ein Detailfoto aus der Stadt
+mit der Frage, wo das ist. Geraten wird in den Kommentaren, jeder
+Kommentar ist ein Los, gezogen wird am 25. Dezember. Einen Tag später
+kommt die Auflösung mit dem Betrieb.
+
+`tools/tuerchen.js` baut beide Karten:
+
+```bash
+node tools/tuerchen.js 1 --bild detail.jpg
+node tools/tuerchen.js 1 --bild detail.jpg --frage "Wo hängt das?"
+node tools/tuerchen.js 1 --loesung aufloesung.jpg --betrieb stauss
+```
+
+| Angabe | Wirkung |
+|---|---|
+| *(erste Zahl)* | Türchen 1 bis 24. Bestimmt Plakette, Dateiname und Farbe |
+| `--bild` | Detailfoto für das Rätsel |
+| `--loesung` | Bild für die Auflösung, verlangt zusätzlich `--betrieb` |
+| `--frage` | Ohne Angabe „Wo ist das?" |
+| `--betrieb` | Slug oder Name aus `betriebe.json`; Name und Adresse kommen von dort |
+
+Die Farbe wechselt mit der Zahl: ungerade creme, gerade orange. Das gibt
+dem Highlight einen Rhythmus, ohne dass jemand etwas auswählen muss.
+
+Fotos dürfen jedes Seitenverhältnis haben, sie werden mittig
+formatfüllend eingesetzt. Hochformat im Verhältnis 1:1 bis 4:5 füllt den
+Rahmen am saubersten.
+
+### Warum der Text nicht weiter unten steht
+
+Instagram legt in Stories oben rund 250 px mit Name und Zeitbalken zu und
+unten rund 250 px mit dem Antwortfeld. Alles Wichtige liegt deshalb
+zwischen y = 250 und y = 1670. Der Bogen am Fuß liegt bewusst darunter –
+dass er verdeckt wird, kostet keine Information. Rutscht der Satz zu
+weit nach unten, weil ein Betriebsname lang ist, sagt das Werkzeug es
+beim Lauf.
+
+Die Auflösungskarte trägt oben rechts **Werbung**, weil dort ein
+zahlender Betrieb genannt wird.
+
 ## Design
 
 Farben und Typografie folgen den Social-Media-Posts des Projekts:
