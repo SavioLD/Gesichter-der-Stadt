@@ -205,6 +205,10 @@ mit der Frage, wo das ist. Geraten wird in den Kommentaren, jeder
 Kommentar ist ein Los, gezogen wird am 25. Dezember. Einen Tag später
 kommt die Auflösung mit dem Betrieb.
 
+**Zwei Formate:** Das Rätsel geht als Feed-Beitrag raus (1080 × 1350),
+die Auflösung am Tag darauf als Story (1080 × 1920). Das Werkzeug wählt
+das Format selbst — `--bild` baut den Beitrag, `--loesung` die Story.
+
 `tools/tuerchen.js` baut beide Karten:
 
 ```bash
@@ -220,9 +224,17 @@ node tools/tuerchen.js 1 --loesung aufloesung.jpg --betrieb stauss
 | `--loesung` | Bild für die Auflösung, verlangt zusätzlich `--betrieb` |
 | `--frage` | Ohne Angabe „Wo ist das?" |
 | `--betrieb` | Slug oder Name aus `betriebe.json`; Name und Adresse kommen von dort |
+| `--format` | `beitrag` oder `story`, falls die Vorauswahl nicht passt |
 
-Die Farbe wechselt mit der Zahl: ungerade creme, gerade orange. Das gibt
-dem Highlight einen Rhythmus, ohne dass jemand etwas auswählen muss.
+Beide Karten eines Türchens tragen **dieselbe Zahl** — die Auflösung
+löst dieses Türchen auf, sie ist nicht das nächste. Die Farbe wechselt
+mit der Zahl (ungerade creme, gerade orange), und die Auflösung nimmt
+jeweils die Gegenfarbe ihres Rätsels. So unterscheiden sich die zwei
+Karten eines Tages, und über den Monat entsteht trotzdem ein Rhythmus.
+
+Geschmückt wird mit einer brennenden Kerze oben rechts und verstreuten
+Flocken im Grund. Die Flocken sind von Hand gesetzt, kein Raster — ein
+gleichmässiges Muster liest sich als Tapete, nicht als Schnee.
 
 Fotos dürfen jedes Seitenverhältnis haben, sie werden mittig
 formatfüllend eingesetzt. Hochformat im Verhältnis 1:1 bis 4:5 füllt den
